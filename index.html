@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LoadLens — Academic Workload Visibility &amp; Coordination</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Root application container rendered by app.js -->
+  <div id="app"></div>
+
+  <!-- Slide-over Date Details Drawer (accessible dialog) -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden>
+    <aside id="date-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div id="drawer-content"></div>
+    </aside>
+  </div>
+
+  <!-- Effort Points & Prototype Help Modal -->
+  <dialog id="help-dialog" class="modal" aria-labelledby="help-title">
+    <div id="help-content"></div>
+  </dialog>
+
+  <!-- Live status toast for confirmations -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
+
